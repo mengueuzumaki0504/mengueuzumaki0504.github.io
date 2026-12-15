@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio de Verone</title>
+<meta name="claude:search" content="Portfolio personnel d'un étudiant camerounais en génie informatique des systèmes logistiques intelligents. Présente son profil, ses compétences, ses projets (mobilité, paiement, IA, FPGA, calcul parallèle) et ses coordonnées. Mise en page sobre, claire et sombre, en français. Inclut le projet MT, une IA de transport et de logistique pour l'Afrique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Mise en page : colonne unique, titres à gauche, grille de projets à deux colonnes */
+:root{--bg:#f4f7f5;--surface:#ffffff;--ink:#102019;--muted:#4f6258;--line:#d5dfd9;--accent:#0b7a4b;--accent-ink:#ffffff;--warm:#c8321f;
+--display:'Bricolage Grotesque',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1511;--surface:#141f19;--ink:#e8f0ec;--muted:#9bb0a5;--line:#263830;--accent:#3ddc97;--accent-ink:#06130d;--warm:#ff7a66;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1511;--surface:#141f19;--ink:#e8f0ec;--muted:#9bb0a5;--line:#263830;--accent:#3ddc97;--accent-ink:#06130d;--warm:#ff7a66;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
+a{color:var(--accent)}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font:700 18px var(--display);text-decoration:none;color:var(--ink)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font:500 14px var(--mono)}
+nav ul a{color:var(--muted);text-decoration:none}nav ul a:hover{color:var(--accent)}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#haut">Verone</a>
+<ul><li><a href="#apropos">À propos</a></li><li><a href="#competences">Compétences</a></li><li><a href="#projets">Projets</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<style>
+header{padding:72px 0 56px}
+.tag{font:500 14px var(--mono);color:var(--accent);margin:0 0 20px}
+header h1{font-size:clamp(40px,8vw,84px);font-weight:700;letter-spacing:-.025em;max-width:14ch}
+header h1 span{color:var(--accent)}
+.lead{max-width:60ch;color:var(--muted);font-size:19px;margin:24px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font:500 15px var(--body);text-decoration:none;border:1px solid var(--line);color:var(--ink);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:48px;align-items:center}
+.photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:14px;border:1px solid var(--line)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:32px}.photo{max-width:260px;order:-1}}
+</style>
+<header id="haut"><div class="wrap">
+<div class="hero">
+<div>
+<p class="tag">Étudiant en GSI, niveau 4 · ESTLC, Université d'Ebolowa · Cameroun</p>
+<h1>Je conçois des systèmes <span>intelligents</span> pour le transport et la logistique.</h1>
+<p class="lead">Je m'appelle AKOA MENGUE Verone Robert, ou simplement Verone. J'étudie le génie informatique des systèmes logistiques intelligents. Je construis des applications mobiles et web, des projets d'IA et des systèmes embarqués pensés pour les réalités de l'Afrique.</p>
+<div class="cta"><a class="btn primary" href="#projets">Voir mes projets</a><a class="btn" href="#contact">Me contacter</a></div>
+</div>
+<img class="photo" src="photo.jpg" alt="Portrait de AKOA MENGUE Verone Robert" width="320" height="400">
+</div>
+</div></header>
+
+<style>
+section{padding:56px 0;border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:32px}
+.sec>h2{font-size:26px;font-weight:700}
+@media (max-width:700px){.sec{grid-template-columns:1fr;gap:20px}}
+.about p{margin:0 0 16px;max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:28px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.fact b{display:block;font:500 13px var(--mono);color:var(--accent);margin-bottom:6px}
+.fact span{font-size:15px}
+</style>
+<section id="apropos"><div class="wrap sec">
+<h2>À propos</h2>
+<div class="about">
+<p>Je veux devenir un leader dans mon domaine et consacrer une part de mes actions et de mes revenus à la paix et à l'harmonie entre les enfants et les hommes.</p>
+<p>Mon parcours vise trois voies à la fois : servir l'État, créer ma propre entreprise et agir dans l'humanitaire. Elon Musk est le modèle d'entrepreneur-innovateur dont je m'inspire.</p>
+<div class="facts">
+<div class="fact"><b>Formation</b><span>Génie informatique des systèmes logistiques intelligents (GSI), niveau 4</span></div>
+<div class="fact"><b>Stage</b><span>Direction des systèmes d'information du MINESUP</span></div>
+<div class="fact"><b>Axes de recherche</b><span>IA, calcul parallèle, architectures émergentes (MCEA)</span></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.chips li{font:400 14px var(--mono);padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.skillgrid{display:grid;gap:28px}
+.skillgrid h3{font:500 13px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
+</style>
+<section id="competences"><div class="wrap sec">
+<h2>Compétences</h2>
+<div class="skillgrid">
+<div><h3>Développement</h3><ul class="chips"><li>Java</li><li>Maven</li><li>Dart</li><li>Flutter</li><li>C</li><li>Python</li><li>LaTeX</li></ul></div>
+<div><h3>Systèmes et matériel</h3><ul class="chips"><li>Verilog</li><li>SystemC</li><li>Vivado</li><li>FPGA</li><li>GPU</li><li>Arduino</li><li>POSIX threads</li><li>OpenMP</li></ul></div>
+<div><h3>Données et outils</h3><ul class="chips"><li>QGIS</li><li>Supabase</li><li>n8n</li><li>Git et GitHub</li><li>Scrum</li><li>Intelligence artificielle</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .kind{font:500 12px var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.card h3{font-size:21px;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .stack{margin-top:auto;padding-top:8px;font:400 13px var(--mono);color:var(--ink)}
+.devnote{margin:0 0 24px;padding:14px 16px;border-left:4px solid var(--warm);background:var(--surface);border-radius:0 8px 8px 0;max-width:70ch;font-size:15.5px}
+.mt{background:var(--surface);border:1px solid var(--accent);border-radius:14px;padding:28px;margin-bottom:16px;display:grid;gap:12px}
+.mt .kind{font:500 12px var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.mt h3{font-size:clamp(24px,4vw,34px)}
+.mt>p{margin:0;color:var(--muted);max-width:62ch}
+.axes{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.axes li{border:1px solid var(--line);border-radius:10px;padding:14px;display:grid;gap:4px;background:var(--bg)}
+.axes b{font:500 15px var(--mono);color:var(--accent)}
+.axes span{font-size:15px;color:var(--muted)}
+.card .kind::after{content:" · en développement";color:var(--muted)}
+</style>
+<section id="projets"><div class="wrap">
+<h2 style="font-size:26px;margin-bottom:20px">Projets</h2>
+<p class="devnote"><b>Projets en cours.</b> Tous les projets ci-dessous sont encore en développement et ne sont pas publics pour le moment. Je présente leur objectif et leur périmètre, sans code ni démonstration.</p>
+<article class="mt">
+<span class="kind">Projet principal · En développement</span>
+<h3>MT, l'intelligence artificielle du transport et de la logistique</h3>
+<p>MT répond aux principaux problèmes du transport et de la logistique en Afrique. Elle se compose de six axes.</p>
+<ul class="axes">
+<li><b>MT-Route</b><span>Aide à la conduite et cartographie</span></li>
+<li><b>MT-Poids</b><span>Estimation du poids par l'IA</span></li>
+<li><b>MT-Retour</b><span>Mise en relation des transporteurs et des marchandises</span></li>
+<li><b>MT-Suivi</b><span>Suivi des véhicules et des colis en temps réel</span></li>
+<li><b>MT-Reserve</b><span>Réservation et paiement à distance</span></li>
+<li><b>MT-Trafic</b><span>Prévision du trafic et itinéraires</span></li>
+</ul>
+</article>
+<div class="grid">
+<article class="card"><span class="kind">Mobilité</span><h3>Aide à la conduite</h3><p>Application qui annonce à l'avance la signalisation verticale et horizontale et les obstacles sur les axes routiers du Cameroun.</p><span class="stack">Mobile · Cartographie</span></article>
+<article class="card"><span class="kind">Paiement</span><h3>ASTA</h3><p>Protocole de paiement sans Internet par Bluetooth, pensé pour les zones à faible connectivité.</p><span class="stack">Bluetooth · Hors ligne</span></article>
+<article class="card"><span class="kind">Intelligence artificielle</span><h3>Poids des camions par IA</h3><p>Maquette d'estimation du poids des camions pour pré-sélectionner les véhicules en surcharge.</p><span class="stack">IA · Vision</span></article>
+<article class="card"><span class="kind">Cartographie</span><h3>Défauts de la RN2</h3><p>Cartographie des nids-de-poule, dégradations, panneaux et marquages de la route nationale 2.</p><span class="stack">QGIS · Couches SIG</span></article>
+<article class="card"><span class="kind">Plateforme</span><h3>ARTISAN_LINK</h3><p>Trouver un artisan au Cameroun. Projet d'équipe de trois, version web et mobile.</p><span class="stack">Java · Base de données · Web et mobile</span></article>
+<article class="card"><span class="kind">Plateforme</span><h3>TransiSmart</h3><p>Réservation en ligne, fret de retour et réduction de la congestion et des coûts de transport.</p><span class="stack">Transport · Logistique</span></article>
+<article class="card"><span class="kind">Automatisation</span><h3>Suivi des livraisons WhatsApp</h3><p>Suivi des livraisons e-commerce par messages WhatsApp, avec flux automatisés et base de données.</p><span class="stack">n8n · API WhatsApp · Supabase</span></article>
+<article class="card"><span class="kind">Calcul haute performance</span><h3>Produit scalaire et matriciel</h3><p>Programmes C parallélisés avec POSIX threads et OpenMP. Comparaison des temps, de l'accélération et de l'efficacité.</p><span class="stack">C · pthreads · OpenMP</span></article>
+<article class="card"><span class="kind">Architecture matérielle</span><h3>Détection de contours de Sobel</h3><p>Implémentation sur CPU, GPU et accélérateur matériel, avec travaux pratiques FIFO et co-simulation SystemC.</p><span class="stack">Verilog · SystemC · Vivado</span></article>
+<article class="card"><span class="kind">Systèmes embarqués</span><h3>Minuterie de cyber</h3><p>Gestion du temps de location d'un poste avec une carte Arduino Uno. Rapport LaTeX et présentation Beamer.</p><span class="stack">Arduino · LaTeX</span></article>
+<article class="card"><span class="kind">Jeu mobile</span><h3>Songo</h3><p>Application mobile du jeu de société traditionnel Songo.</p><span class="stack">Dart · Flutter</span></article>
+<article class="card"><span class="kind">Banque</span><h3>Fin Manager</h3><p>Application Java de gestion bancaire, organisée autour d'entités et de DTO, avec son diagramme de classes.</p><span class="stack">Java · Maven · GitHub</span></article>
+</div>
+</div></section>
+
+<style>
+.contact h2{font-size:26px}
+.clist{display:grid;gap:14px;max-width:520px}
+.clist a,.clist div{display:flex;justify-content:space-between;gap:16px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none;color:var(--ink);font-size:16px;flex-wrap:wrap}
+.clist b{font:500 13px var(--mono);color:var(--muted)}
+.clist a:hover{border-color:var(--accent)}
+.note{font:400 13px var(--mono);color:var(--warm);margin-top:14px}
+</style>
+<section id="contact"><div class="wrap sec contact">
+<h2>Contact</h2>
+<div>
+<p style="margin:0 0 20px;max-width:56ch">Un projet, un stage ou une collaboration ? Écris-moi.</p>
+<div class="clist">
+<a href="mailto:mengueverone05@gmail.com"><b>E-mail</b><span>mengueverone05@gmail.com</span></a>
+<a href="tel:+237696260083"><b>Téléphone</b><span>696 26 00 83</span></a>
+<div><b>Localisation</b><span>Ambam et Ebolowa, Cameroun</span></div>
+</div>
+</div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font:400 14px var(--mono)}
+</style>
+<footer><div class="wrap">© 2026 AKOA MENGUE Verone Robert · ESTLC, Université d'Ebolowa</div></footer>
+
+</body>
+</html>
