@@ -125,17 +125,20 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 <h2 style="font-size:26px;margin-bottom:20px">Projets</h2>
 <p class="devnote"><b>Projets en cours.</b> Tous les projets ci-dessous sont encore en développement et ne sont pas publics pour le moment. Je présente leur objectif et leur périmètre, sans code ni démonstration.</p>
 <article class="mt">
-<span class="kind">Projet principal · En cours de développement</span>
+<span class="kind">Projet principal · Architecture & Prototypes validés (6 axes)</span>
 <h3>MT, l'intelligence artificielle du transport et de la logistique</h3>
-<p>MT répond aux principaux problèmes du transport et de la logistique au Cameroun, en Afrique et plus tard dans le monde entier. Elle se compose de six axes.</p>
+<p>Plateforme modulaire conçue pour le transport et la logistique au Cameroun et en Afrique. Reposant sur un socle unifié (FastAPI, PostgreSQL/PostGIS, vision par ordinateur et protocole hors ligne ASTA BLE), elle articule six axes opérationnels :</p>
 <ul class="axes">
-<li><b>MT-Route</b><span>Aide à la conduite et cartographie</span></li>
-<li><b>MT-Poids</b><span>Estimation du poids par l'IA</span></li>
-<li><b>MT-Retour</b><span>Mise en relation des transporteurs et des marchandises</span></li>
-<li><b>MT-Suivi</b><span>Suivi des véhicules et des colis en temps réel</span></li>
-<li><b>MT-Reserve</b><span>Réservation et paiement à distance</span></li>
-<li><b>MT-Trafic</b><span>Prévision du trafic et itinéraires</span></li>
+<li><b>MT-Poids</b><span>Estimation du poids par vision IA (écrasement des essieux)</span></li>
+<li><b>MT-Route</b><span>Aide à la conduite et cartographie SIG/QGIS (corridor RN2)</span></li>
+<li><b>MT-Suivi</b><span>Télémétrie GPS hors-ligne et notifications colis WhatsApp</span></li>
+<li><b>MT-Retour</b><span>Matching spatial intelligent transporteurs ↔ marchandises</span></li>
+<li><b>MT-Reserve</b><span>Réservation et paiement hors ligne sécurisé via ASTA BLE</span></li>
+<li><b>MT-Trafic</b><span>Prévision de congestion et calcul d'itinéraires optimaux</span></li>
 </ul>
+<div class="actions" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;padding-top:14px;border-top:1px solid var(--line)">
+<a href="https://github.com" target="_blank" rel="noopener" style="font:500 13px var(--mono);padding:8px 14px;border-radius:6px;text-decoration:none;background:var(--accent);color:var(--accent-ink)">Architecture & Code (GitHub)</a>
+</div>
 </article>
 <div class="grid">
 <article class="card"><span class="kind">Paiement</span><h3>ASTA</h3><p>Protocole de paiement sans Internet par Bluetooth, pensé pour les zones à faible connectivité.</p><span class="stack">Bluetooth · Hors ligne</span></article>
